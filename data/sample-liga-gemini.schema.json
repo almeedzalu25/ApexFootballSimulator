@@ -1,0 +1,91 @@
+{
+  "_keterangan": "Skema 1 File JSON Terpadu. Gunakan Menu 26 (Generator & Liga JSON) di dalam aplikasi untuk membangkitkan 1.800 klub lengkap secara otomatis atau mengunggah file .json liga Anda sendiri.",
+  "meta": {
+    "leagueId": "liga-gemini",
+    "leagueName": "Liga Gemini",
+    "culture": "1. Anglo-Saxon",
+    "seed": "GEMINI-2026",
+    "season": 1,
+    "week": 1,
+    "regularWeeks": 49,
+    "phase": "REGULAR",
+    "promoQuota": 6,
+    "relegQuota": 6
+  },
+  "pyramid": [
+    {
+      "tier": 1,
+      "zones": 1,
+      "clubsPerZone": 50,
+      "promoQuota": 0,
+      "relegQuota": 6,
+      "shieldMode": "none"
+    },
+    {
+      "tier": 4,
+      "zones": 3,
+      "clubsPerZone": 50,
+      "promoQuota": 6,
+      "relegQuota": 6,
+      "shieldMode": "multi-zone-shield"
+    },
+    {
+      "tier": 7,
+      "zones": 6,
+      "clubsPerZone": 50,
+      "promoQuota": 6,
+      "relegQuota": 6,
+      "shieldMode": "multi-zone-shield"
+    }
+  ],
+  "zones": [
+    {
+      "id": "T1-Z1",
+      "tier": 1,
+      "index": 1,
+      "name": "Tier 1 • Zona Nasional"
+    }
+  ],
+  "clubs": [
+    {
+      "id": "CLB-0001",
+      "name": "Oak United",
+      "tier": 1,
+      "zoneId": "T1-Z1",
+      "budget": 45000000,
+      "wageBudget": 11250000,
+      "stadiumName": "Stadion Oak United",
+      "stadiumCapacity": 62000,
+      "facilityLevel": 10
+    }
+  ],
+  "players": [
+    {
+      "id": "PLR-000001",
+      "clubId": "CLB-0001",
+      "name": "Arthur Smith",
+      "age": 24,
+      "pos": "ST",
+      "altPos": [
+        "LW",
+        "RW"
+      ],
+      "ovr": 86,
+      "marketValue": 42000000,
+      "wage": 189000,
+      "contractYears": 4,
+      "attrs": {
+        "pace": 88,
+        "stamina": 84,
+        "strength": 82,
+        "agility": 86,
+        "passing": 79,
+        "shooting": 89,
+        "dribbling": 85,
+        "defending": 38,
+        "vision": 81,
+        "gk": 15
+      }
+    }
+  ]
+}
